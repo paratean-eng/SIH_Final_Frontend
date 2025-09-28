@@ -81,7 +81,7 @@ export const Chatbot = () => {
         user_id: "dashboard_user"
       };
 
-      const response = await fetch('http://localhost:8000/chat', {
+      const response = await fetch('https://sih-backend-5lq8.onrender.com/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)

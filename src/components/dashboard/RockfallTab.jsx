@@ -194,7 +194,7 @@ export const RockfallTab = () => {
         formData.append('file', blob, 'frame.jpg');
         
         try {
-          const response = await fetch('http://localhost:8000/predict_frame', {
+          const response = await fetch('https://sih-backend-5lq8.onrender.com/predict_frame', {
             method: 'POST',
             body: formData,
           });
@@ -293,7 +293,7 @@ export const RockfallTab = () => {
       formData.append('file', uploadedFile);
 
       const endpoint = 'predict_vedio';
-      const response = await fetch(`http://localhost:8000/${endpoint}`, {
+      const response = await fetch(`https://sih-backend-5lq8.onrender.com/${endpoint}`, {
         method: 'POST',
         body: formData,
       });
